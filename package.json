@@ -1,0 +1,41 @@
+{
+  "name": "vscode-hotkeys-shower",
+  "displayName": "Hotkeys Shower",
+  "description": "Show editor hotkeys in a quick menu",
+  "version": "0.0.1",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:hotkeysShower.show"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "hotkeysShower.show",
+        "title": "Show Hotkeys"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "hotkeysShower.show",
+        "key": "ctrl+alt+shift+h",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.5",
+    "@types/vscode": "^1.85.0"
+  }
+}
